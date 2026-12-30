@@ -1,0 +1,1633 @@
+{
+ "about": [
+  {
+   "title": "About Hoist",
+   "text": "Hoist shows 197 flags: those of the 193 members of the United Nations, and of Vatican City, Palestine, Kosovo and Taiwan. The hoist is the edge of a flag nearest the pole."
+  },
+  {
+   "title": "Reading the meanings",
+   "text": "Few countries fix the meaning of their flag in law. Where a law, a constitution or a government sets one out, the text often says so. “Commonly”, “popularly” and “also read as” mark explanations that people give but that nobody has settled. “By tradition”, “in legend” and “said to” mark stories without firm evidence. The rest are the meanings that reference works usually give."
+  },
+  {
+   "title": "How it was checked",
+   "text": "In December 2026 the text for every flag was compared with its Wikipedia article and its World Factbook entry. Palestine has no Factbook entry of its own. Where those sources disagreed, laws, constitutions, government pages, newspapers and Flags of the World were read as well. Claims that no source supported were taken out. Where the sources still differ, the text gives both accounts or keeps to what they share."
+  },
+  {
+   "title": "The drawings",
+   "text": "The flags come from country-flags, a public-domain collection by Hampus Nilsson based on Wikimedia Commons. Three were redrawn here to match newer designs: Kyrgyzstan and South Sudan from 2023, and North Korea from 2026. The painted flags are made from the same drawings.",
+   "link": {
+    "title": "country-flags on GitHub",
+    "url": "https://github.com/hampusborgos/country-flags"
+   }
+  }
+ ],
+ "by": {
+  "title": "Ethan Illingworth",
+  "url": "https://github.com/ethanill/hoist",
+  "about": "Built by"
+ },
+ "main": [
+  {
+   "title": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_national_flags_of_sovereign_states",
+   "about": "The article on each flag, in English unless another language is named."
+  },
+  {
+   "title": "The World Factbook, CIA",
+   "url": "https://github.com/factbook/factbook.json",
+   "about": "The flag entry for every country here except Palestine, which has none. Read in a public archive because the Factbook itself has closed."
+  },
+  {
+   "title": "Flags of the World",
+   "url": "https://www.crwflags.com/fotw/flags/",
+   "about": "Pages by flag researchers, with laws and decrees quoted. Used where the first two disagreed."
+  },
+  {
+   "title": "World Population Prospects 2024, United Nations",
+   "url": "https://population.un.org/wpp/",
+   "about": "How many people live in each country, estimated for July 2023 and read in Wikipedia’s copy of the table. This sets the levels in Flaggle."
+  },
+  {
+   "title": "Natural Earth",
+   "url": "https://www.naturalearthdata.com/",
+   "about": "The coasts and borders on the globe and on the maps in Orienteering, from its public-domain map. It draws who holds the land. Crimea, Northern Cyprus, Somaliland and Western Sahara were changed here to follow the United Nations."
+  },
+  {
+   "title": "Constitute",
+   "url": "https://www.constituteproject.org/",
+   "about": "National constitutions in English. Used where a constitution describes the flag."
+  }
+ ],
+ "flags": {
+  "af": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Afghanistan"
+   }
+  ],
+  "al": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Albania"
+   }
+  ],
+  "dz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Algeria"
+   }
+  ],
+  "ad": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Andorra"
+   }
+  ],
+  "ao": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Angola"
+   },
+   {
+    "title": "Constitution of Angola, 2010",
+    "url": "https://www.constituteproject.org/constitution/Angola_2010"
+   }
+  ],
+  "ag": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Antigua_and_Barbuda"
+   }
+  ],
+  "ar": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Argentina"
+   }
+  ],
+  "am": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Armenia"
+   }
+  ],
+  "au": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Australia"
+   }
+  ],
+  "at": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Austria"
+   }
+  ],
+  "az": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Azerbaijan"
+   }
+  ],
+  "bs": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Bahamas"
+   }
+  ],
+  "bh": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bahrain"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/bh.html"
+   }
+  ],
+  "bd": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh"
+   }
+  ],
+  "bb": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Barbados"
+   }
+  ],
+  "by": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Belarus"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/by.html"
+   },
+   {
+    "title": "President of the Republic of Belarus: the national flag",
+    "url": "https://president.gov.by/en/president/detjam/flag"
+   }
+  ],
+  "be": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Belgium"
+   }
+  ],
+  "bz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Belize"
+   }
+  ],
+  "bj": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Benin"
+   }
+  ],
+  "bt": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bhutan"
+   }
+  ],
+  "bo": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bolivia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/bo.html"
+   },
+   {
+    "title": "Flags of the World: the decree of 2004",
+    "url": "https://www.crwflags.com/fotw/flags/bo_2004.html"
+   }
+  ],
+  "ba": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bosnia_and_Herzegovina"
+   }
+  ],
+  "bw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Botswana"
+   }
+  ],
+  "br": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Brazil"
+   }
+  ],
+  "bn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Brunei"
+   }
+  ],
+  "bg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bulgaria"
+   }
+  ],
+  "bf": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Burkina_Faso"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/bf.html"
+   }
+  ],
+  "bi": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Burundi"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/bi.html"
+   }
+  ],
+  "kh": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Cambodia"
+   }
+  ],
+  "cm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Cameroon"
+   }
+  ],
+  "ca": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Canada"
+   }
+  ],
+  "cv": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Cape_Verde"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/cv.html"
+   },
+   {
+    "title": "Constitution of Cape Verde, 1992",
+    "url": "https://www.constituteproject.org/constitution/Cape_Verde_1992"
+   }
+  ],
+  "cf": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Central_African_Republic"
+   }
+  ],
+  "td": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Chad"
+   }
+  ],
+  "cl": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Chile"
+   }
+  ],
+  "cn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_China"
+   }
+  ],
+  "co": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Colombia"
+   }
+  ],
+  "km": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Comoros"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/km.html"
+   },
+   {
+    "title": "Constitution of the Comoros, 2018",
+    "url": "https://www.constituteproject.org/constitution/Comoros_2018"
+   }
+  ],
+  "cg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_the_Congo"
+   }
+  ],
+  "cd": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Democratic_Republic_of_the_Congo"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/cd.html"
+   },
+   {
+    "title": "Constitution of the Democratic Republic of the Congo",
+    "url": "https://www.constituteproject.org/constitution/Democratic_Republic_of_the_Congo_2011"
+   }
+  ],
+  "cr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Costa_Rica"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/cr.html"
+   },
+   {
+    "title": "Wikipedia in Spanish: Bandera de Costa Rica",
+    "url": "https://es.wikipedia.org/wiki/Bandera_de_Costa_Rica"
+   }
+  ],
+  "ci": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast"
+   }
+  ],
+  "hr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Croatia"
+   }
+  ],
+  "cu": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Cuba"
+   }
+  ],
+  "cy": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Cyprus"
+   }
+  ],
+  "cz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Czech_Republic"
+   }
+  ],
+  "dk": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dannebrog"
+   }
+  ],
+  "dj": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Djibouti"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/dj.html"
+   },
+   {
+    "title": "Wikipedia in French: Drapeau de Djibouti",
+    "url": "https://fr.wikipedia.org/wiki/Drapeau_de_Djibouti"
+   }
+  ],
+  "dm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Dominica"
+   }
+  ],
+  "do": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Dominican_Republic"
+   }
+  ],
+  "ec": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Ecuador"
+   }
+  ],
+  "eg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Egypt"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/eg.html"
+   }
+  ],
+  "sv": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_El_Salvador"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sv.html"
+   },
+   {
+    "title": "El Salvador.com: the national flags",
+    "url": "https://www.elsalvador.com/noticias/nacional/banderas-nacionales-simbolos-patrios/1292121/2026/"
+   }
+  ],
+  "gq": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea"
+   },
+   {
+    "title": "Constitution of Equatorial Guinea",
+    "url": "https://www.constituteproject.org/constitution/Equatorial_Guinea_2012"
+   }
+  ],
+  "er": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Eritrea"
+   }
+  ],
+  "ee": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Estonia"
+   }
+  ],
+  "sz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Eswatini"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sz.html"
+   }
+  ],
+  "et": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Ethiopia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/et.html"
+   }
+  ],
+  "fj": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Fiji"
+   }
+  ],
+  "fi": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Finland"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/fi.html"
+   },
+   {
+    "title": "Ministry of the Interior, Finland: history of the flag",
+    "url": "https://intermin.fi/en/flag-and-arms/about-the-flag/history-of-the-flag"
+   }
+  ],
+  "fr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_France"
+   },
+   {
+    "title": "Élysée: le drapeau français",
+    "url": "https://www.elysee.fr/la-presidence/le-drapeau-francais"
+   }
+  ],
+  "ga": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Gabon"
+   }
+  ],
+  "gm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Gambia"
+   }
+  ],
+  "ge": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Georgia_(country)"
+   }
+  ],
+  "de": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Germany"
+   }
+  ],
+  "gh": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Ghana"
+   }
+  ],
+  "gr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Greece"
+   }
+  ],
+  "gd": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Grenada"
+   }
+  ],
+  "gt": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Guatemala"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/gt.html"
+   },
+   {
+    "title": "Prensa Libre: Día de la Bandera",
+    "url": "https://www.prensalibre.com/vida/escenario/cuando-es-el-dia-de-la-bandera-en-guatemala/"
+   }
+  ],
+  "gn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Guinea"
+   }
+  ],
+  "gw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Guinea-Bissau"
+   },
+   {
+    "title": "Constitution of Guinea-Bissau",
+    "url": "https://www.constituteproject.org/constitution/Guinea_Bissau_1996"
+   }
+  ],
+  "gy": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Guyana"
+   }
+  ],
+  "ht": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Haiti"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ht.html"
+   },
+   {
+    "title": "Wikipedia in French: Drapeau d'Haïti",
+    "url": "https://fr.wikipedia.org/wiki/Drapeau_d%27Ha%C3%AFti"
+   }
+  ],
+  "hn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Honduras"
+   }
+  ],
+  "hu": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Hungary"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/hu.html"
+   },
+   {
+    "title": "Constitution of Hungary",
+    "url": "https://www.constituteproject.org/constitution/Hungary_2016"
+   }
+  ],
+  "is": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Iceland"
+   }
+  ],
+  "in": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_India"
+   }
+  ],
+  "id": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Indonesia"
+   }
+  ],
+  "ir": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Iran"
+   }
+  ],
+  "iq": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Iraq"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/iq.html"
+   }
+  ],
+  "ie": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Ireland"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ie.html"
+   },
+   {
+    "title": "Irish Examiner: origins of the tricolour",
+    "url": "https://www.irishexaminer.com/opinion/commentanalysis/arid-41790848.html"
+   },
+   {
+    "title": "Waterford News & Star: was the first tricolour flown in Waterford?",
+    "url": "https://www.waterford-news.ie/news/was-the-first-irish-tricolour-flown-in-waterford-local-historian-unearths-potential-hard-truths_arid-89387.html"
+   },
+   {
+    "title": "History Ireland",
+    "url": "https://historyireland.com/reflections-on-irish-national-flags-1798-1848/"
+   }
+  ],
+  "il": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Israel"
+   }
+  ],
+  "it": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Italy"
+   }
+  ],
+  "jm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Jamaica"
+   }
+  ],
+  "jp": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Japan"
+   }
+  ],
+  "jo": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Jordan"
+   }
+  ],
+  "kz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan"
+   }
+  ],
+  "ke": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Kenya"
+   }
+  ],
+  "ki": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Kiribati"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ki.html"
+   }
+  ],
+  "xk": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Kosovo"
+   }
+  ],
+  "kw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Kuwait"
+   }
+  ],
+  "kg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/kg.html"
+   }
+  ],
+  "la": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Laos"
+   }
+  ],
+  "lv": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Latvia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/lv.html"
+   }
+  ],
+  "lb": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/lb.html"
+   },
+   {
+    "title": "Constitution of Lebanon",
+    "url": "https://www.constituteproject.org/constitution/Lebanon_2004"
+   }
+  ],
+  "ls": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Lesotho"
+   }
+  ],
+  "lr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Liberia"
+   }
+  ],
+  "ly": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Libya"
+   }
+  ],
+  "li": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein"
+   }
+  ],
+  "lt": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Lithuania"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/lt.html"
+   },
+   {
+    "title": "Wikipedia in Lithuanian: Lietuvos vėliava",
+    "url": "https://lt.wikipedia.org/wiki/Lietuvos_v%C4%97liava"
+   }
+  ],
+  "lu": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Luxembourg"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/lu.html"
+   }
+  ],
+  "mg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Madagascar"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mg.html"
+   }
+  ],
+  "mw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Malawi"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mw.html"
+   }
+  ],
+  "my": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Malaysia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/my.html"
+   }
+  ],
+  "mv": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Maldives"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mv.html"
+   },
+   {
+    "title": "Constitution of the Maldives, 2008",
+    "url": "https://www.constituteproject.org/constitution/Maldives_2008"
+   }
+  ],
+  "ml": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Mali"
+   }
+  ],
+  "mt": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Malta"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mt.html"
+   }
+  ],
+  "mh": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Marshall_Islands"
+   }
+  ],
+  "mr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Mauritania"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mr.html"
+   },
+   {
+    "title": "Burkina24, 17 August 2017",
+    "url": "https://burkina24.com/2017/08/17/la-mauritanie-officialise-le-changement-de-drapeau-et-la-suppression-du-senat/"
+   },
+   {
+    "title": "Wikipedia: 2017 Mauritanian constitutional referendum",
+    "url": "https://en.wikipedia.org/wiki/2017_Mauritanian_constitutional_referendum"
+   }
+  ],
+  "mu": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Mauritius"
+   }
+  ],
+  "mx": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Mexico"
+   }
+  ],
+  "fm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Federated_States_of_Micronesia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/fm.html"
+   }
+  ],
+  "md": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Moldova"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/md.html"
+   },
+   {
+    "title": "Flags of the World: the flag law of 2010",
+    "url": "https://www.crwflags.com/fotw/flags/md_law.html"
+   },
+   {
+    "title": "Wikipedia in Romanian: Drapelul Republicii Moldova",
+    "url": "https://ro.wikipedia.org/wiki/Drapelul_Republicii_Moldova"
+   }
+  ],
+  "mc": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Monaco"
+   }
+  ],
+  "mn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Mongolia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mn.html"
+   }
+  ],
+  "me": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Montenegro"
+   }
+  ],
+  "ma": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Morocco"
+   }
+  ],
+  "mz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Mozambique"
+   }
+  ],
+  "mm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Myanmar"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/mm.html"
+   },
+   {
+    "title": "Constitution of Myanmar",
+    "url": "https://www.constituteproject.org/constitution/Myanmar_2015"
+   }
+  ],
+  "na": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Namibia"
+   }
+  ],
+  "nr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Nauru"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/nr.html"
+   }
+  ],
+  "np": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal"
+   }
+  ],
+  "nl": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Netherlands"
+   },
+   {
+    "title": "Wikipedia in Dutch: Vlag van Nederland",
+    "url": "https://nl.wikipedia.org/wiki/Vlag_van_Nederland"
+   }
+  ],
+  "nz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_New_Zealand"
+   }
+  ],
+  "ni": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Nicaragua"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ni.html"
+   },
+   {
+    "title": "Law on national symbols, 27 August 1971",
+    "url": "https://nicaragua.justia.com/nacionales/leyes/ley-sobre-caracteristicas-y-uso-de-los-simbolos-patrios-aug-27-1971/gdoc/"
+   },
+   {
+    "title": "Wikipedia in Spanish: Bandera de Nicaragua",
+    "url": "https://es.wikipedia.org/wiki/Bandera_de_Nicaragua"
+   }
+  ],
+  "ne": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Niger"
+   }
+  ],
+  "ng": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Nigeria"
+   }
+  ],
+  "kp": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_North_Korea"
+   }
+  ],
+  "mk": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_North_Macedonia"
+   }
+  ],
+  "no": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Norway"
+   }
+  ],
+  "om": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Oman"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/om.html"
+   },
+   {
+    "title": "Royal Decree 53/2004, in Arabic",
+    "url": "https://qanoon.om/p/2004/rd2004053/"
+   }
+  ],
+  "pk": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Pakistan"
+   }
+  ],
+  "pw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Palau"
+   }
+  ],
+  "ps": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Palestine"
+   }
+  ],
+  "pa": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Panama"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/pa.html"
+   },
+   {
+    "title": "Panamá América: historia de la bandera",
+    "url": "https://www.panamaamerica.com.pa/nacion/historia-de-la-bandera-panamena-303232"
+   },
+   {
+    "title": "Wikipedia in Spanish: Bandera de Panamá",
+    "url": "https://es.wikipedia.org/wiki/Bandera_de_Panam%C3%A1"
+   }
+  ],
+  "pg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Papua_New_Guinea"
+   }
+  ],
+  "py": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Paraguay"
+   }
+  ],
+  "pe": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Peru"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/pe.html"
+   }
+  ],
+  "ph": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Philippines"
+   }
+  ],
+  "pl": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Poland"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/pl.html"
+   }
+  ],
+  "pt": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Portugal"
+   }
+  ],
+  "qa": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Qatar"
+   }
+  ],
+  "ro": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Romania"
+   }
+  ],
+  "ru": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Russia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ru.html"
+   }
+  ],
+  "rw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Rwanda"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/rw.html"
+   },
+   {
+    "title": "Constitution of Rwanda",
+    "url": "https://www.constituteproject.org/constitution/Rwanda_2015"
+   }
+  ],
+  "kn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Saint_Kitts_and_Nevis"
+   }
+  ],
+  "lc": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Saint_Lucia"
+   }
+  ],
+  "vc": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Saint_Vincent_and_the_Grenadines"
+   }
+  ],
+  "ws": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Samoa"
+   }
+  ],
+  "sm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_San_Marino"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sm.html"
+   },
+   {
+    "title": "Wikipedia in Italian: Bandiera di San Marino",
+    "url": "https://it.wikipedia.org/wiki/Bandiera_di_San_Marino"
+   }
+  ],
+  "st": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/st.html"
+   },
+   {
+    "title": "Constitution of São Tomé and Príncipe",
+    "url": "https://www.constituteproject.org/constitution/Sao_Tome_and_Principe_1990"
+   }
+  ],
+  "sa": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Saudi_Arabia"
+   }
+  ],
+  "sn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Senegal"
+   }
+  ],
+  "rs": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Serbia"
+   }
+  ],
+  "sc": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Seychelles"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sc.html"
+   }
+  ],
+  "sl": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Sierra_Leone"
+   }
+  ],
+  "sg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+   }
+  ],
+  "sk": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Slovakia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sk.html"
+   }
+  ],
+  "si": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Slovenia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/si.html"
+   }
+  ],
+  "sb": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Solomon_Islands"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sb.html"
+   }
+  ],
+  "so": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Somalia"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/so.html"
+   }
+  ],
+  "za": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_South_Africa"
+   }
+  ],
+  "kr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_South_Korea"
+   }
+  ],
+  "ss": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_South_Sudan"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ss.html"
+   },
+   {
+    "title": "Eye Radio, 25 August 2023",
+    "url": "https://eyeradio.org/media-authority-warns-against-use-of-wrong-national-flag/"
+   }
+  ],
+  "es": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Spain"
+   }
+  ],
+  "lk": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Sri_Lanka"
+   }
+  ],
+  "sd": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Sudan"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sd.html"
+   }
+  ],
+  "sr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Suriname"
+   }
+  ],
+  "se": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Sweden"
+   }
+  ],
+  "ch": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Switzerland"
+   }
+  ],
+  "sy": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Syria"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/sy.html"
+   }
+  ],
+  "tw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_China"
+   }
+  ],
+  "tj": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Tajikistan"
+   }
+  ],
+  "tz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Tanzania"
+   }
+  ],
+  "th": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Thailand"
+   }
+  ],
+  "tl": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Timor-Leste"
+   },
+   {
+    "title": "Constitution of Timor-Leste, 2002",
+    "url": "https://www.constituteproject.org/constitution/East_Timor_2002"
+   }
+  ],
+  "tg": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Togo"
+   }
+  ],
+  "to": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Tonga"
+   }
+  ],
+  "tt": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Trinidad_and_Tobago"
+   }
+  ],
+  "tn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Tunisia"
+   }
+  ],
+  "tr": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Turkey"
+   }
+  ],
+  "tm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/tm.html"
+   }
+  ],
+  "tv": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Tuvalu"
+   }
+  ],
+  "ug": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Uganda"
+   }
+  ],
+  "ua": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Ukraine"
+   }
+  ],
+  "ae": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_Arab_Emirates"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ae.html"
+   }
+  ],
+  "gb": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Union_Jack"
+   }
+  ],
+  "us": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+   }
+  ],
+  "uy": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Uruguay"
+   }
+  ],
+  "uz": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Uzbekistan"
+   }
+  ],
+  "vu": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Vanuatu"
+   }
+  ],
+  "va": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Vatican_City"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/va.html"
+   }
+  ],
+  "ve": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Venezuela"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/ve.html"
+   }
+  ],
+  "vn": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Vietnam"
+   },
+   {
+    "title": "Flags of the World",
+    "url": "https://www.crwflags.com/fotw/flags/vn.html"
+   }
+  ],
+  "ye": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Yemen"
+   }
+  ],
+  "zm": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Zambia"
+   }
+  ],
+  "zw": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Zimbabwe"
+   }
+  ]
+ }
+}
